@@ -10,7 +10,7 @@
 
 `main = xmonad gnomeConfig`
 
-Compile this config file by typing xmonad --recompile at the terminal.
+Compile this config file by typing `xmonad --recompile` at the terminal.
 
 
 3. Tell gnome to use xmonad instead of metacity. At the terminal, enter:
