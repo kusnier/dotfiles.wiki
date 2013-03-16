@@ -1,3 +1,4 @@
+* Emmet
 * SublimeBlockCursor
 * VintageEx
 * Vintage Surround
