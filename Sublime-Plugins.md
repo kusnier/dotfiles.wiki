@@ -1,6 +1,8 @@
 * Emmet
+* Package Control
 * SublimeBlockCursor
-* VintageEx
-* Vintage Surround
+* SublimeCodeIntel
+* SublimeLinter
 * Vintage Numbers
-* VintageLines
+* Vintage Surround
+* VintageEx
