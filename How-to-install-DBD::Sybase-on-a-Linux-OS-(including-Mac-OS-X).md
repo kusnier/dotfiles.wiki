@@ -1,10 +1,14 @@
-Download FreeTDS from http://www.freetds.org
+Install freetds with homebrew: `brew install freedts`
+
+OR Download FreeTDS from http://www.freetds.org
 
 Unzip the file to a directory and from that directory do the following:
 
     $ ./configure --prefix=/usr/local/freetds
     $ make
     $ sudo make install
+
+
 
 Download DBD::Sybase
 The recommended choice is DBD::Sybase from Michael Peppler.
