@@ -12,7 +12,7 @@ Despite the name it works for any Sybase or Microsoft SQL Server.
 DBD::Sybase uses the ct-lib API and works well
 
     $ cd DBD-Sybase-0.91
-    $ export SYBASE=/usr/local/freetds
+    $ export SYBASE=/usr/local/opt/freetds
     $ perl Makefile.PL
     $ make
     $ sudo make install
