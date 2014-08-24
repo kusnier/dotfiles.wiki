@@ -34,6 +34,7 @@
 ** Hystrix Dashboard https://github.com/Netflix/Hystrix/wiki/Dashboard
 * [RxJava](https://github.com/ReactiveX/RxJava) – Reactive Extensions for the JVM – a library for composing asynchronous and event-based programs using observable sequences for the Java VM.
 * [Turbine](https://github.com/Netflix/Turbine) - Low latency high throughput aggregator for real time streams
+* [SLF4J](http://www.slf4j.org/) - The Simple Logging Facade for Java (SLF4J) serves as a simple facade or abstraction for various logging frameworks (e.g. java.util.logging, logback, log4j) allowing the end user to plug in the desired logging framework at deployment time. 
 
 
 ### Logging, Metrics, Monitoring
