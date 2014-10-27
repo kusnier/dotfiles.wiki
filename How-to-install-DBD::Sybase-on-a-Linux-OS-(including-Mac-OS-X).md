@@ -8,7 +8,7 @@ Unzip the file to a directory and from that directory do the following:
     $ make
     $ sudo make install
 
-
+(Test the hint under: http://stackoverflow.com/questions/17818688/using-ubuntu-how-do-i-install-dbdsybase-from-cpan )
 
 Download DBD::Sybase
 The recommended choice is DBD::Sybase from Michael Peppler.
