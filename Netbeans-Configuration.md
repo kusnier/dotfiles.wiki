@@ -13,3 +13,4 @@ Plugins:
 * Vagrant (category: tools)
 * Bootstrap Glyphicons icons (category: web)
 * Font Awesome icons (category: web)
+* http://www.sickboy.cz/checkstyle/download.html
