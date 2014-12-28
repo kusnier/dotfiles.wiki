@@ -14,3 +14,4 @@ Plugins:
 * Bootstrap Glyphicons icons (category: web)
 * Font Awesome icons (category: web)
 * http://www.sickboy.cz/checkstyle/download.html
+* Cool Editor Actions (category: infrastructure)
