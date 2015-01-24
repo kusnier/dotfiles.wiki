@@ -15,3 +15,4 @@ Plugins:
 * Font Awesome icons (category: web)
 * http://www.sickboy.cz/checkstyle/download.html
 * Cool Editor Actions (category: infrastructure)
+* EasyUML (http://plugins.netbeans.org/plugin/55435/easyuml)
