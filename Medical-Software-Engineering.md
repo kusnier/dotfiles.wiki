@@ -1,6 +1,7 @@
 ## Dicom
 
 * 3DSlicer (http://download.slicer.org/)
+* DVTk (http://dvtk.org/)
 
 ## HL7
 
