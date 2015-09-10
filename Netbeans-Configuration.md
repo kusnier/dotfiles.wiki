@@ -16,3 +16,4 @@ Plugins:
 * http://www.sickboy.cz/checkstyle/download.html
 * Cool Editor Actions (category: infrastructure)
 * EasyUML (http://plugins.netbeans.org/plugin/55435/easyuml)
+* NB MindMap Editor (http://www.igormaznitsa.com/netbeans-mmd-plugin/)
