@@ -1,7 +1,8 @@
-## Dicom
+## DICOM
 
 * 3DSlicer (http://download.slicer.org/)
 * DVTk (http://dvtk.org/)
+* DICOM Editor Tool (http://sourceforge.net/projects/dvt/files/DICOM%20Editor/DICOM%20Editor%203.2.6/)
 
 ## HL7
 
