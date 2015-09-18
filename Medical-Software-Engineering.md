@@ -15,4 +15,5 @@
 
 ### Installer
 
+* Nullsoft Scriptable Install System (http://nsis.sourceforge.net/)
 * NSIS Dialog Designer (http://coolsoft.altervista.org/en/nsisdialogdesigner)
