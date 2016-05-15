@@ -18,3 +18,4 @@ Plugins:
 * EasyUML (http://plugins.netbeans.org/plugin/55435/easyuml)
 * NB MindMap Editor (http://www.igormaznitsa.com/netbeans-mmd-plugin/)
 * Maven Hierarchical View (http://plugins.netbeans.org/plugin/45180)
+* JPA Modeler (http://jpamodeler.github.io/)
