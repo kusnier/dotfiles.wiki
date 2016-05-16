@@ -19,3 +19,4 @@ Plugins:
 * NB MindMap Editor (http://www.igormaznitsa.com/netbeans-mmd-plugin/)
 * Maven Hierarchical View (http://plugins.netbeans.org/plugin/45180)
 * JPA Modeler (http://jpamodeler.github.io/)
+* Entity Expander (https://blogs.oracle.com/geertjan/entry/netbeans_ide_8_1_plugin3)
