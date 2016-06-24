@@ -1,4 +1,4 @@
-Install freetds with homebrew: `brew install freedts`
+Install freetds with homebrew: `brew install freetds`
 
 OR Download FreeTDS from http://www.freetds.org
 
