@@ -5,6 +5,7 @@
 * [Postman is an API platform for developers to design, build, test and iterate their APIs](https://www.postman.com/)
 * [Der präziseste Übersetzer der Welt - DeepL Translate](https://www.deepl.com/de/translator)
 * [Docker Desktop](https://www.docker.com/products/docker-desktop/)
+* [Fingertips - Get things done, fast!](https://www.getfingertips.com/)
 
 ## Linux
 
