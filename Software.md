@@ -21,7 +21,7 @@
 * [OnTopReplica (A real-time always-on-top “replica” of a window of your choice)](https://github.com/LorenzCK/OnTopReplica)
 * [Apache JMeter](https://jmeter.apache.org/)
 * [Greenshot is a light-weight screenshot software tool](https://getgreenshot.org/)
-
+* [WinDirStat is a disk usage statistics viewer and cleanup tool](https://windirstat.net/)
 
 ## Java
 
@@ -33,6 +33,7 @@
 * [Luke is the GUI tool for introspecting your Lucene / Solr index.](https://github.com/DmitryKey/luke/tree/pivot-luke)
 * [Portecle is a user friendly GUI application for creating, managing and examining keystores, keys, certificates, certificate requests, certificate revocation lists and more.](https://github.com/scop/portecle)
 * [Apache Directory Studio](https://directory.apache.org/studio/)
+
 
 ## HL7 / DICOM
 
