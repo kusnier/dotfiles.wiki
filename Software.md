@@ -1,5 +1,9 @@
 # My Software for development
 
+## Rest
+
+* [Postman is an API platform for developers to design, build, test and iterate their APIs](https://www.postman.com/)
+
 ## Linux
 
 * tbd
@@ -20,6 +24,9 @@
 * [OWASP ZAP Zed Attack Proxy](https://www.zaproxy.org/)
 * [Katalon - An all-in-one test automation solution](https://katalon.com/)
 * [Memory Analyzer (MAT)](https://www.eclipse.org/mat/)
+* [Luke is the GUI tool for introspecting your Lucene / Solr index.](https://github.com/DmitryKey/luke/tree/pivot-luke)
+* [Portecle is a user friendly GUI application for creating, managing and examining keystores, keys, certificates, certificate requests, certificate revocation lists and more.](https://github.com/scop/portecle)
+* [Apache Directory Studio](https://directory.apache.org/studio/)
 
 ## HL7
 
