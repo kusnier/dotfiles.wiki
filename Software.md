@@ -19,7 +19,7 @@
 * [Visual Studio Code](https://code.visualstudio.com/)
 * [OnTopReplica (A real-time always-on-top “replica” of a window of your choice)](https://github.com/LorenzCK/OnTopReplica)
 * [Apache JMeter](https://jmeter.apache.org/)
-* [https://getgreenshot.org/](https://getgreenshot.org/)
+* [Greenshot is a light-weight screenshot software tool](https://getgreenshot.org/)
 
 
 ## Java
