@@ -24,6 +24,7 @@
 * [Apache JMeter](https://jmeter.apache.org/)
 * [Greenshot is a light-weight screenshot software tool](https://getgreenshot.org/)
 * [WinDirStat is a disk usage statistics viewer and cleanup tool](https://windirstat.net/)
+* [‎Power Automate for Desktop](‎https://powerautomate.microsoft.com/en-us/desktop/)
 
 ## Java
 
