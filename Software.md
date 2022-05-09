@@ -31,7 +31,8 @@
 * [Portecle is a user friendly GUI application for creating, managing and examining keystores, keys, certificates, certificate requests, certificate revocation lists and more.](https://github.com/scop/portecle)
 * [Apache Directory Studio](https://directory.apache.org/studio/)
 
-## HL7
+## HL7 / DICOM
 
 * [The HAPI TestPanel is a full featured HL7 message editor, transmitter and receiver.](https://hapifhir.github.io/hapi-hl7v2/hapi-testpanel/)
 * [SmartHL7 Tools](https://foldda.com/smarthl7-tools/)
+* [DICOM Validation Toolkit](https://github.com/dvtk-org/DVTk)
