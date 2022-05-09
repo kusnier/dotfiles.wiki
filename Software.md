@@ -6,6 +6,7 @@
 * [Der präziseste Übersetzer der Welt - DeepL Translate](https://www.deepl.com/de/translator)
 * [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 * [Fingertips - Get things done, fast!](https://www.getfingertips.com/)
+* [HxD for is a fast free hex editor](https://mh-nexus.de)
 
 ## Linux
 
