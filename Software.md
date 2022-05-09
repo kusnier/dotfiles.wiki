@@ -1,8 +1,9 @@
 # My Software for development
 
-## Rest
+## Tools
 
 * [Postman is an API platform for developers to design, build, test and iterate their APIs](https://www.postman.com/)
+* [Der präziseste Übersetzer der Welt - DeepL Translate](https://www.deepl.com/de/translator)
 
 ## Linux
 
@@ -16,6 +17,7 @@
 * [Visual Studio Code](https://code.visualstudio.com/)
 * [OnTopReplica (A real-time always-on-top “replica” of a window of your choice)](https://github.com/LorenzCK/OnTopReplica)
 * [Apache JMeter](https://jmeter.apache.org/)
+
 
 ## Java
 
