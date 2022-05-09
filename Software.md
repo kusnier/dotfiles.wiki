@@ -7,6 +7,7 @@
 * [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 * [Fingertips - Get things done, fast!](https://www.getfingertips.com/)
 * [HxD for is a fast free hex editor](https://mh-nexus.de)
+* [Wireshark is the world’s foremost and widely-used network protocol analyzer.](https://www.wireshark.org/)
 
 ## Linux
 
