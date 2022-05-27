@@ -25,6 +25,7 @@
 * [Greenshot is a light-weight screenshot software tool](https://getgreenshot.org/)
 * [WinDirStat is a disk usage statistics viewer and cleanup tool](https://windirstat.net/)
 * [‎Power Automate for Desktop](‎https://powerautomate.microsoft.com/en-us/desktop/)
+* [MultiDesk is a tabbed remote desktop client (terminal services client)](http://www.hoowi.com/multidesk/index.en.html)
 
 ## Java
 
